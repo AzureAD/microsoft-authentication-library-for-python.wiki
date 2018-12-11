@@ -24,4 +24,4 @@ In order to help more app developers, our work on this library will be from thre
 
 * **On-demand Release**:
   We do not have a specific release cadence. We do on-demand release often,
-  so that you don't need to wait long for a bugfix. Try it by sending us bug reports. :-)
+  so that you don't need to wait long for a bugfix. Try it by sending us [bug reports](../../issues). :-)
