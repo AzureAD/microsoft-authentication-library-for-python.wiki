@@ -1,7 +1,6 @@
 Wiki Sections
 
 * [[Roadmap]]
-* [[Milestones]]
 * [[Breaking Changes]]
 * [[FAQ]]
 
