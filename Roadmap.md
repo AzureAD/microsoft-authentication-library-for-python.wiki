@@ -13,6 +13,7 @@ In order to help more app developers, our work on this library will be from thre
 * **Functionality Completeness**:
 - [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
 - [ ] The library will also support [Azure AD B2C](https://azure.microsoft.com/services/active-directory-b2c/).
+- [ ] Support On-Behalf-Of flow.
 
 
 * **Samples for onboarding**:
