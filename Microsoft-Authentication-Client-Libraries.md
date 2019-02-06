@@ -1,4 +1,4 @@
-Microsoft provides Active Directory Authentication Library (ADAL) for AAD v1 endpoint, and Microsoft Authentication Library (MSAL) for AAD v2 endpoint.
+Microsoft provides Active Directory Authentication Library (ADAL) for Azure AD, and Microsoft Authentication Library (MSAL) for Microsoft Identity platform (Azure AD v2).
 
 Both ADAL and MSAL are implemented in different languages, and some languages naturally covers multiple platforms.
 
@@ -8,11 +8,11 @@ Both ADAL and MSAL are implemented in different languages, and some languages na
 |-------------|------------|------------|------------|------------|------------|---------------|
 | .Net (C#)   | ADAL, MSAL | ADAL, MSAL | MSAL       | ADAL, MSAL | ADAL, MSAL |
 | Python      | ADAL, MSAL | ADAL, MSAL | ADAL, MSAL |
-| Objective C |            |            | ADAL, MSAL | ADAL, MSAL |            |
+| Objective C |            |            | ADAL       | ADAL, MSAL |            |
 | Android     |            |            |            |            | ADAL, MSAL |
 | Java        | ADAL       | ADAL       | ADAL       |
 | Node.js     | ADAL       | ADAL       | ADAL       |
-| C++         | ADAL       |            |            |            |            |
+| C++         |            |            |            |            |            |
 | Javascript  |            |            |            |            |            | ADAL, MSAL |
 
 We are actively working on covering more and more platforms.
