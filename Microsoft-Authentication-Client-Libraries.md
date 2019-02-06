@@ -6,7 +6,7 @@ Both ADAL and MSAL are implemented in different languages, and some languages na
 
 |             | Windows    | Linux      | macOS      | iOS        | Android    | Browser (SPA) |
 |-------------|------------|------------|------------|------------|------------|---------------|
-| .Net (C#)   | ADAL, MSAL | ADAL, MSAL |            | ADAL, MSAL | ADAL, MSAL |
+| .Net (C#)   | ADAL, MSAL | ADAL, MSAL | MSAL       | ADAL, MSAL | ADAL, MSAL |
 | Python      | ADAL, MSAL | ADAL, MSAL | ADAL, MSAL |
 | Objective C |            |            | ADAL, MSAL | ADAL, MSAL |            |
 | Android     |            |            |            |            | ADAL, MSAL |
