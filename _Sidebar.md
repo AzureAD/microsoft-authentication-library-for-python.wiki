@@ -1,8 +1,9 @@
-Wiki Sections
+General Information
 
 * [[Roadmap]]
 * [[Breaking Changes]]
 * [[FAQ]]
+* [[Username Password Authentication]]
 
 Relevant Resources
 
