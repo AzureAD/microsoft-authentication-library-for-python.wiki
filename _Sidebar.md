@@ -4,6 +4,7 @@ General Information
 * [[Breaking Changes]]
 * [[FAQ]]
 * [[Username Password Authentication]]
+* [How to generate secret and/or certificate for Confidential Client](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Client-Credentials)
 
 Relevant Resources
 
