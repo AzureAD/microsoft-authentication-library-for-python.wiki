@@ -14,6 +14,9 @@ In order to help more app developers, our work on this library will be from thre
 - [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
 - [ ] The library will also support [Azure AD B2C](https://azure.microsoft.com/services/active-directory-b2c/).
 - [ ] Support On-Behalf-Of flow.
+- [ ] ADFS 2019
+- [ ] ADFS 2016 (TBD)
+- [ ] [Feature requests in Github, sorted by thumbs-up](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc)
 
 
 * **Samples for onboarding**:
