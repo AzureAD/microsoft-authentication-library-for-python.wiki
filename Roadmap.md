@@ -22,7 +22,7 @@ In order to help more app developers, our work on this library will be from thre
 * **Samples for onboarding**:
   Onboarding has been a frequent request when we are maintaining similar SDKs. We hear you!
 
-- [ ] Let [every possible usage scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-authentication-scenarios#application-types-and-scenarios)
+- [X] Let [every possible usage scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types)
   be covered by a sample.
 - [x] Provide API reference documentation. [Done](https://msal-python.rtfd.io/).
 
