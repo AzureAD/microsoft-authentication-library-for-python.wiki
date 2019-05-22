@@ -17,6 +17,7 @@ In order to help more app developers, our work on this library will be from thre
 - [ ] ADFS 2019
 - [ ] ADFS 2016 (TBD)
 - [ ] [Feature requests in Github, sorted by thumbs-up](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc)
+- [ ] Managed Identity
 
 
 * **Samples for onboarding**:
