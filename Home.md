@@ -9,9 +9,8 @@ In order to help more app developers, our work on this library will be from thre
 
 * **Roadmap**:
 - [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
-- [ ] [Planned milestones, sorted roughly in release order](https://github.com/AzureAD/microsoft-authentication-library-for-python/milestones?direction=asc&sort=title&state=open)
-- [ ] [Feature requests in Github, sorted by thumbs-up](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc)
-- [x] Previous releases can be found in [github releases page here](../releases)
+- [ ] [Planned milestones, sorted roughly in release order](../milestones?direction=asc&sort=title&state=open)
+- [ ] [Feature requests in Github, sorted by thumbs-up](../issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc)
 
 * **Samples for onboarding**:
   Onboarding has been a frequent request when we are maintaining similar SDKs. We hear you!
@@ -21,5 +20,5 @@ In order to help more app developers, our work on this library will be from thre
 - [x] Provide [API reference documentation](https://msal-python.rtfd.io/).
 
 * **On-demand Release**:
-  We do not have a specific release cadence. We do on-demand release often,
+  We do not have a specific release cadence. We do [on-demand release often](../releases),
   so that you don't need to wait long for a bugfix. Try it by sending us [bug reports](../issues). :-)
