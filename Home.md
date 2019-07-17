@@ -9,6 +9,7 @@ In order to help more app developers, our work on this library will be from thre
 
 * **Roadmap**:
 - [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
+- [ ] [Planned milestones, sorted roughly in release order](https://github.com/AzureAD/microsoft-authentication-library-for-python/milestones?direction=asc&sort=title&state=open)
 - [ ] [Feature requests in Github, sorted by thumbs-up](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc)
 - [x] Previous releases can be found in [github releases page here](../releases)
 
