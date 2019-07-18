@@ -15,9 +15,9 @@ In order to help more app developers, our work on this library will be from thre
 * **Samples for onboarding**:
   Onboarding has been a frequent request when we are maintaining similar SDKs. We hear you!
 
-- [X] Let [every possible usage scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types)
-  be covered by a sample.
-- [x] Provide [API reference documentation](https://msal-python.rtfd.io/).
+- [ ] Let [every currently-supported usage scenarios be covered by a sample](https://github.com/AzureAD/microsoft-authentication-library-for-python/tree/dev/sample).
+  (There may be [more usage scenarios](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types) that this library does not currently support, though.)
+- [x] Provide [API reference documentation](https://msal-python.rtfd.io/). The documented APIs are official public interface maintained with [Semantic Versioning](https://semver.org/) approach. Other undocumented internal helpers are subject to change without ahead notice.
 
 * **On-demand Release**:
   We do not have a specific release cadence. We do [on-demand release often](../releases),
