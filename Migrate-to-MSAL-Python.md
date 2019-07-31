@@ -10,7 +10,8 @@ and your end user will see minimal amount of sign-in prompt.
 
 But if your existing project was using other OAuth2 libraries (including but not limited to ADAL Python) and your RTs were stored there, and now you want to migrate your project to MSAL Python, you may also want to migrate those RTs into MSAL Python so that your existing end users would not need to sign in again.
 
-One of the way to do it, is to use MSAL Python to acquire a new access token with the previous RT,
+Starting from MSAL Python 0.6.0, one of the way to do it,
+is to use MSAL Python to acquire a new access token with the previous RT,
 and then when a new RT comes back, MSAL will store it in the usual way.
 As this method is intended for scenarios that are not typical, it is NOT readily accessible with the official API surface.
 You will have to call it via an internal helper `app.client`,
