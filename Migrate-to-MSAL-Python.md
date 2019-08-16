@@ -33,6 +33,8 @@ for old_rt, old_scope in get_preexisting_rt_and_their_scopes_from_elsewhere(...)
         # If your old RT came from ADAL Python which uses resource rather than scope,
         # you need to somehow convert your v1 resource into v2 scopes
         # See https://docs.microsoft.com/en-us/azure/active-directory/develop/azure-ad-endpoint-comparison#scopes-not-resources
+        # You can probably just append "/.default" to your v1 resource to form a scope
+        # See https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#the-default-scope
 
     result = app.client.obtain_token_by_refresh_token(old_rt, scope=scopes)
     # Providing that the above function call would succeed, the new token(s) would be returned,
