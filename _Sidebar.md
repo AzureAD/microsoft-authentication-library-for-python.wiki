@@ -2,7 +2,6 @@ General Information
 
 * [[Roadmap]]
 * [[Breaking Changes]]
-* [[FAQ]]
 * [[Username Password Authentication]]
 * [How to generate secret and/or certificate for Confidential Client](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Client-Credentials)
 * [[Migrate to MSAL Python]]
@@ -10,4 +9,5 @@ General Information
 Relevant Resources
 
 * [AAD Developer Guide](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-developers-guide)
+* [Community-driven FAQs](../issues?q=is%3Aissue+label%3Aquestion+sort%3Acomments-desc)
 * [[Microsoft Authentication Client Libraries]] on different platforms and languages
