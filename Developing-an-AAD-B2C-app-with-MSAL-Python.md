@@ -2,12 +2,12 @@
 
 ## Use MSAL Python to work with B2C
 
-Summary:
+You can use MSAL Python to sign-in users with social identities, acquire token, customize the sign-in experience, by using [Azure AD B2C](https://aka.ms/aadb2c).
+AAD B2C is built around the notion of [policies](https://docs.microsoft.com/en-us/azure/active-directory-b2c/active-directory-b2c-reference-policies).
+In MSAL Python, specifying a policy translates to providing an authority.
 
-You can use MSAL Python to sign-in users with social identities, acquire token, customize the sign-in experience, by using [Azure AD B2C](https://aka.ms/aadb2c). AAD B2C is built around the notion of policies. In MSAL Python, specifying a policy translates to providing an authority.
-
-1. When you instantiate the client application, you need to specify the policy in authority, and every usual `acquire_token_by_xyz(...)` would work with that policy.
-2. When you want to invoke a policy for Edit Profile or Reset Password, you call the [`get_authorization_request_url()`](https://msal-python.readthedocs.io/en/latest/#msal.ClientApplication.get_authorization_request_url) of that client application instance you created in step 1.
+* When you instantiate the client application, you need to specify the policy in authority, and every usual `acquire_token_by_xyz(...)` would work with that policy.
+* When you want to use a policy, such as for Edit Profile or Reset Password, you create a `PublicClientApplication` with the authority containing that policy, and then call the [`get_authorization_request_url()`](https://msal-python.readthedocs.io/en/latest/#msal.ClientApplication.get_authorization_request_url).
 
 ### Authority for a B2C tenant and policy
 
@@ -81,7 +81,6 @@ We recommend do it by calling
 app = msal.PublicClientApplication(
     "your_client_id",
     authority="https://contoso.b2clogin.com/contoso.onmicrosoft.com/b2c_1_edit_profile",
-    ...
     )
 uri = app.get_authorization_request_url(
     scopes,  # It can be an empty list
@@ -135,7 +134,7 @@ The workaround is to customize your B2C policy to populate and return a `preferr
 or simply call your `app.get_accounts()` without a specific username parameter.
 
 
-## Samples illustrating acquiring tokens interactively with MSAL.NET for B2C applications
+## Samples illustrating acquiring tokens interactively with MSAL Python for B2C applications
 
 Sample | Platform | Description
 ------ | -------- | -----------
