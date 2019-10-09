@@ -58,6 +58,18 @@ Because you will still typically reuse same MSAL app and its token cache for the
 and only create new MSAL app on-the-fly when invoking EditProfile or ResetPassword policies,
 whose returned token (if any) would not be useful anyway.
 
+### Example of EditProfile and ResetPassword policies
+
+When you want to provide a customized experience when your B2C end users edit their profile or reset password,
+you want to apply the B2C EditProfile policy.
+The way to do this, is by creating an MSAL app instance with the specific authority for that policy,
+and then call `get_authorization_request_url(...)`.
+
+```python
+def profile():  # This is a web app controller using Flask framework
+    app = _build_msal_app(authority=app_config.B2C_PROFILE_AUTHORITY)
+    return redirect(app.get_authorization_request_url([], state=..., redirect_uri=...))
+```
 
 ### Resource Owner Password Credentials (ROPC) With B2C
 
