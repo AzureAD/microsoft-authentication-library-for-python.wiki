@@ -6,7 +6,7 @@ In addition to the public cloud​, Azure Active Directory is deployed in th
 - Azure China 21Vianet
 - Azure Germany
 
-Note that enabling your application for sovereign clouds requires you to:
+Note that enabling your application for national clouds requires you to:
 
 - Register your application in a specific portal, depending on the cloud. For more information on how to choose the portal refer [App registration endpoints](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-national-cloud#app-registration-endpoints)
 - Use any of the [samples](https://github.com/AzureAD/microsoft-authentication-library-for-python/tree/dev/sample) from the repo with a few changes to the configuration, depending on the cloud, which are mentioned next.
