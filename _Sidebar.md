@@ -8,6 +8,7 @@ General Information
 * [[Token Cache Serialization]]
 * [[Handle Errors and Exceptions]]
 * [[Logging]]
+* [[Developing an AAD B2C app with MSAL Python]]
 * [[Active Directory Federation Services (AD FS) Support]]
 * [[National Clouds]]
 
