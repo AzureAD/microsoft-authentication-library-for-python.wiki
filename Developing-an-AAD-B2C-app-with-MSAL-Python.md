@@ -1,5 +1,3 @@
-> This page is currently a preview. The actual feature in MSAL Python has NOT been implemented yet.
-
 ## Use MSAL Python to work with B2C
 
 ### Summary
