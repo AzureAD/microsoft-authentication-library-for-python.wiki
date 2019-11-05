@@ -1,5 +1,4 @@
-Migrate existing Refresh Tokens into MSAL Python
-------------------------------------------------
+# Migrate existing Refresh Tokens into MSAL Python
 
 MSAL is not a low-level OAuth2 library. MSAL actually wraps and hides the concept of Refresh Token (RT) away from you.
 So if you started your project with MSAL Python and following its
@@ -44,8 +43,17 @@ for old_rt, old_scope in get_preexisting_rt_and_their_scopes_from_elsewhere(...)
 You can also use this method for various integration scenarios where you have a refresh token available.
 
 
-Migrate from ADAL Python to MSAL Python
----------------------------------------
+# Migrate from ADAL Python to MSAL Python
+
+## Differences
+
+If you are already familiar with the Azure AD for developers (v1.0) endpoint (and ADAL Python), you might want to read [What's different about the Microsoft identity platform (v2.0) endpoint?](https://docs.microsoft.com/en-us/azure/active-directory/develop/azure-ad-endpoint-comparison).
+
+## Scopes not resources
+
+ADAL Python acquires tokens for resources, but MSAL Python acquires tokens for scopes. The API surface in MSAL Python does not have resource paramater anymore. You would need to provide scopes as a list of strings that declare the desired permissions and resources that are requested. Well known scopes are the [Microsoft Graph's scopes](https://docs.microsoft.com/en-us/graph/permissions-reference).
+
+## API mapping
 
 | API in ADAL Python  | Roughly maps to API in MSAL Python |
 | ------------------- | ---------------------------------- |
