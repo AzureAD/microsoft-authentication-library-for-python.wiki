@@ -11,9 +11,18 @@ In MSAL Python, specifying a user flow translates to providing an authority.
   `https://{tenant_name}.b2clogin.com/{tenant_name}.onmicrosoft.com/{user_flow}`.
   And then every usual `acquire_token_by_xyz(...)` would work with that user flow.
   There is no API surface difference between B2C and non-B2C scenarios.
-* Some user flows are essentially customized user experience, such as Edit Profile user flow or Reset Password user flow.
-  You create a `PublicClientApplication` with the authority containing that `{user_flow}`,
-  and then call the `get_authorization_request_url(...)` accordingly.
+  Just swap a different set of configuration, and the same
+  [web app sample](https://github.com/Azure-Samples/ms-identity-python-webapp)
+  would work for both non-B2C and B2C scenarios.
+* Some user flows, such as Edit Profile user flow or Reset Password user flow,
+  are essentially customized user experience. You can get a URL to those pages
+  by creating a `PublicClientApplication` with the authority containing that `{user_flow}`,
+  and then calling the `get_authorization_request_url(...)`.
+  (In our [web app sample](https://github.com/Azure-Samples/ms-identity-python-webapp),
+  we even provide a higher level helper for them.)
+
+More details of these summary are described below.
+
 
 ### Authority for a B2C tenant and user flow
 
@@ -42,6 +51,8 @@ app = msal.PublicClientApplication(  # Or ConfidentialClientApplication(...)
 
 Acquiring a token for an Azure AD B2C protected API, based on the user flow already provided as part of the authority,
 are exactly the same as what you would do in non-B2C scenario.
+That's why our non-B2C [Python web app sample](https://github.com/Azure-Samples/ms-identity-python-webapp)
+doubles as a B2C web app sample. Its major file `app.py` works on both non-B2C and B2C scenarios without any change.
 
 ```python
 app.acquire_token_by_xyz(...)  # Same as in non-B2C scenarios
@@ -57,16 +68,25 @@ whose returned token (if any) would not be useful anyway.
 
 ### Example of EditProfile and ResetPassword user flows
 
-When you want to provide a customized experience when your B2C end users edit their profile or reset password,
-you want to apply the B2C EditProfile user flow, or Reset Password user flow, respectively.
-The way to do this, is by creating an MSAL app instance with the specific authority for that user flow,
-and then call `get_authorization_request_url(...)`.
+EditProfile and ResetPassword user flows are:
 
-```python
-def profile():  # This is a web app controller using Flask framework
-    app = _build_msal_app(authority=app_config.B2C_PROFILE_AUTHORITY)
-    return redirect(app.get_authorization_request_url([], state=..., redirect_uri=...))
+* less about acquiring tokens.
+  That might not be obvious, but it is because currently the tokens issued by one B2C user flow
+  are not necessarily compatible with tokens issued by another B2C user flow.
+  Nonetheless, the safer pattern is to organize your web app to not share those tokens.
+* more about a customized user experience.
+  Imagine in an old school web app (even outside of the context of MSAL or B2C),
+  how would you provide a customized Edit Profile experience?
+  You would include a link into your web app's navigation bar, pointing to that customized page.
+
+[Our B2C web app sample](https://github.com/Azure-Samples/ms-identity-python-webapp/commit/6b7cb85b79571f0164b3cb13ab998e3976293739#diff-fb5aa1cd1261d08d02db6f7dc314d9ab)
+is exactly organized that way to hide all the underlying decisions.
+You would just need to update your HTML template to include new link to, for example, the Edit Profile page.
+
+```html
+<a href='{{_build_auth_url(authority=config["B2C_PROFILE_AUTHORITY"])}}'>Edit Profile</a>
 ```
+
 
 ### Resource Owner Password Credentials (ROPC) With B2C
 
@@ -107,4 +127,4 @@ or simply call your `app.get_accounts()` without a specific username parameter.
 
 Sample | Platform | Description
 ------ | -------- | -----------
-[Microsoft Identity Python Web App](https://github.com/Azure-Samples/ms-identity-python-webapp/pull/4) | All platforms supporting Python | A web app showcasing how to use MSAL Python to authenticate users via Azure Active Directory B2C, and access a Web API with the resulting tokens.
+[Microsoft Identity Python Web App](https://github.com/Azure-Samples/ms-identity-python-webapp) | All platforms supporting Python | A web app showcasing how to use MSAL Python to authenticate users via Azure Active Directory B2C, and access a Web API with the resulting tokens.
