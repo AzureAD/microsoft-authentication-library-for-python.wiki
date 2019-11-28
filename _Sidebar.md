@@ -1,23 +1,34 @@
-### General Information
+### Getting started with MSAL Python
 
-* [[Roadmap]]
-* [[Breaking Changes]]
+* [[Home]]
+* [Why use MSAL Python](Why-use-MSAL-Python)
+* [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
+* [Scenarios](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Scenarios)
+* [Client Applications](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Applications)
+* [Acquiring tokens](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens)
+* [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
+
+
+### Advanced topics
+
+* [Migrate to MSAL Python](https://docs.microsoft.com/en-us/azure/active-directory/develop/migrate-python-adal-msal)
+* [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging?tabs=python)
+* [Handle Errors and Exceptions](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=python)
+* [Conditional Access](Conditional-Access-and-Claims-Challenges)
+* [Token Cache Serialization](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-python-token-cache-serialization)
+* [[Developing an AAD B2C app with MSAL Python]]
+* [Active Directory Federation Services (AD FS) Support](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-python-adfs-support)
+* [National Clouds](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-national-cloud?tabs=python)
 * [[Username Password Authentication]]
 * [How to generate secret and/or certificate for Confidential Client](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Client-Credentials)
-* [[Migrate to MSAL Python]]
-* [[Token Cache Serialization]]
-* [[Handle Errors and Exceptions]]
-* [[Logging]]
-* [[Developing an AAD B2C app with MSAL Python]]
-* [[Active Directory Federation Services (AD FS) Support]]
-* [[National Clouds]]
 
 ### News
-- [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-python/releases)
-- [MSAL Python 1.0.0 Public Preview](msal-python-1-release)
+* [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-python/releases)
+* [MSAL Python 1.0.0 Public Preview](msal-python-1-release)
+* [[Roadmap]]
 
 ### Relevant Resources
 
-* [AAD Developer Guide](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-developers-guide)
+* [AAD Developer Guide](https://aka.ms/aaddevv2)
 * [Community-driven FAQs](../issues?q=is%3Aissue+label%3Aquestion+sort%3Acomments-desc)
-* [[Microsoft Authentication Client Libraries]] on different platforms and languages
+* [Microsoft Authentication Client Libraries on different platforms and languages](https://docs.microsoft.com/en-us/azure/active-directory/develop/reference-v2-libraries#microsoft-supported-libraries-by-os--language)

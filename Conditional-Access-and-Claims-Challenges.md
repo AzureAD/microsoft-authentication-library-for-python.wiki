@@ -16,7 +16,7 @@ or something similar. In this case, you can pass the claims in the acquire token
 
 When calling an API requiring Conditional Access, your application will need to handle claim challenge error.
 This will appear as
-[an MSAL Python error response](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Handle-Errors-and-Exceptions#most-errors-are-conveyed-as-a-return-value)
+[an MSAL Python error response](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=python)
 where the Claims property won't be empty.
 
 To handle the claim challenge, you'll need to use the `claims` parameter of the `get_authorization_request_url()` method.
