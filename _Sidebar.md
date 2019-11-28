@@ -3,10 +3,10 @@
 * [[Home]]
 * [Why use MSAL Python](Why-use-MSAL-Python)
 * [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
-* [Scenarios](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Scenarios)
-* [Client Applications](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Applications)
-* [Acquiring tokens](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens)
-* [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
+* [Scenarios](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Scenarios)
+* [Client Applications](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Client-Applications)
+* [Acquiring tokens](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Acquiring-Tokens)
+* [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
 
 
 ### Advanced topics
