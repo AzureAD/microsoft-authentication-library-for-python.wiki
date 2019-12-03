@@ -1,24 +1,19 @@
-Microsoft Authentication Library (MSAL) for Python gives your app the ability to begin using the [Microsoft Cloud](https://cloud.microsoft.com/)
-by supporting [Microsoft Azure Active Directory](https://azure.microsoft.com/en-us/services/active-directory/)
-and [Microsoft Accounts](https://account.microsoft.com/)
-in a converged experience using industry standard OAuth2 and OpenID Connect.
-The library will also support [Azure AD B2C](https://azure.microsoft.com/services/active-directory-b2c/).
+The Microsoft Authentication Library for Python enables applications to integrate with the [Microsoft identity platform](https://aka.ms/aaddevv2). It allows you to sign in users or apps with Microsoft identities (Azure AD, Microsoft accounts and Azure AD B2C accounts) and obtain tokens to call Microsoft APIs such as [Microsoft Graph](https://graph.microsoft.io/) or your own APIs registered with the Microsoft identity platform. It is built using industry standard OAuth2 and OpenID Connect protocols.
 
-MSAL Python aims to be the most convenient way to help achieving the goals outlined above.
-In order to help more app developers, our work on this library will be from three areas:
+## Overview
 
-* **Roadmap**:
-- [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
-- [ ] [Planned milestones, sorted roughly in release order](../milestones?direction=asc&sort=title&state=open)
-- [ ] [Feature requests in Github, sorted by thumbs-up](../issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc)
+1. [Why use MSAL Python?](Why-use-MSAL-Python)
 
-* **Samples for onboarding**:
-  Onboarding has been a frequent request when we are maintaining similar SDKs. We hear you!
+2. **Pre-requisite**: Before using MSAL Python you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
 
-- [ ] Let [every currently-supported usage scenarios be covered by a sample](https://github.com/AzureAD/microsoft-authentication-library-for-python/tree/dev/sample).
-  (There may be [more usage scenarios](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types) that this library does not currently support, though.)
-- [x] Provide [API reference documentation](https://msal-python.rtfd.io/). The documented APIs are official public interface maintained with [Semantic Versioning](https://semver.org/) approach. Other undocumented internal helpers are subject to change without ahead notice.
+3. Learn about the supported [scenarios](Scenarios).
 
-* **On-demand Release**:
-  We do not have a specific release cadence. We do [on-demand release often](../releases),
-  so that you don't need to wait long for a bugfix. Try it by sending us [bug reports](../issues). :-)
+4. To start using MSAL Python, instantiate and configure the [client application](Client-Applications).
+
+5. Learn about the ways to [acquire a token](Acquiring-Tokens) using MSAL Python.
+
+6. Follow [best practices for a robust enterprise ready application](Best-practices).
+
+7. Refer [Github issues](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues) for known issues and bugs.
+
+8. Refer to the [Roadmap](Roadmap) for details about the upcoming releases and plans.

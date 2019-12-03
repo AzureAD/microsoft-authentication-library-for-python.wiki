@@ -1,32 +1,15 @@
-The MSAL Python Roadmap 2019
-============================
+## Roadmap
 
-The MSAL library for Python gives your app the ability to begin using the [Microsoft Cloud](https://cloud.microsoft.com/)
-by supporting [Microsoft Azure Active Directory](https://azure.microsoft.com/en-us/services/active-directory/)
-and [Microsoft Accounts](https://account.microsoft.com/)
-in a converged experience using industry standard OAuth2 and OpenID Connect.
-The library will also support [Azure AD B2C](https://azure.microsoft.com/services/active-directory-b2c/).
-
-MSAL Python aims to be the most convenient way to help achieving the goals outlined above.
-In order to help more app developers, our work on this library will be from three areas:
-
-* **Functionality Completeness**:
-- [x] Feature parity with ADAL Python, including token acquisition and token cache (but with different API and format).
-- [ ] The library will also support [Azure AD B2C](https://azure.microsoft.com/services/active-directory-b2c/).
-- [ ] Support On-Behalf-Of flow.
-- [ ] ADFS 2019
-- [ ] ADFS 2016 (TBD)
-- [ ] [Feature requests in Github, sorted by thumbs-up](https://github.com/AzureAD/microsoft-authentication-library-for-python/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc)
-- [ ] Managed Identity
-
-
-* **Samples for onboarding**:
-  Onboarding has been a frequent request when we are maintaining similar SDKs. We hear you!
-
-- [X] Let [every possible usage scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-app-types)
-  be covered by a sample.
-- [x] Provide API reference documentation. [Done](https://msal-python.rtfd.io/).
-
-* **On-demand Release**:
-  We do not have a specific release cadence. We do on-demand release often,
-  so that you don't need to wait long for a bugfix. Try it by sending us [bug reports](../issues). :-)
+Date | Release | Main features
+-----| ------- | ---------|
+Coming soon| 1.1.0 |[Milestone 1.1.0](https://github.com/AzureAD/microsoft-authentication-library-for-python/milestone/7)
+11/2019| 1.0.0 | [Public Preview of MSAL Python](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/msal-python-1-release)
+10/2019 | 0.9.0 | Improvements to API of previous released features. Release candidate for 1.0.0.
+10/2019 | 0.8.0 | Support for B2C authentication, Helper method to get id token in auth code flow
+09/2019 | 0.7.0| Support On-behalf-of flow
+07/2019 | 0.6.0 | Support for direct authentication with ADFS 2019
+07/2019 | 0.5.0 | Supports SubjectName/Issuer (SNI) authentication, customizable client claims for confidential client
+05/2019 | 0.4.0 | New API to remove and sign out an account
+04/2019 | 0.3.0 | FOCI support, Cache compatibility with MSAL.NET, Java  |
+03/2019 | 0.2.0 | Support for token cache sharing with MSAL.NET |
+12/2018 | 0.1.0 | ADAL parity
