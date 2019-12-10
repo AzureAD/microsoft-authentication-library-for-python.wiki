@@ -75,7 +75,7 @@ So it took roughly 0.4x seconds to acquire a token.
 What is going on?
 -----------------
 
-Because acquiring a token, MSAL would need to hit several discovery endpoint to find some metadata.
+Before acquiring a token, MSAL would need to hit several discovery endpoint to find some metadata.
 These metadata are infrequently changed, so they can be cached and reused.
 All these are standard practice happening on the HTTP layer,
 that's why MSAL Python does not have to implement such behavior by itself,
