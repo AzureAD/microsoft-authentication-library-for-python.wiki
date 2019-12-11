@@ -88,5 +88,6 @@ Conclusion
 ----------
 
 Now you have it, a whopping 50% to 100% performance gain with only one single line of code.
+And it is universally applicable to all your apps utilizing HTTP.
 
 Happy Hacking!
