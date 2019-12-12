@@ -4,7 +4,7 @@ Instance Metadata Caching
     "I feel the need - the need for speed!" -- Quoted from the movie Top Gun
 
 Every developer wants his/her program runs faster.
-In this essay, we are going to show you how you can add a one-liner to make your MSAL Python powered app to acquire a token roughly 50%~100% faster!
+In this essay, we are going to show you how you can add a one-liner to make your MSAL Python powered app to acquire a token roughly 1.5x to 2x faster!
 
 
 Preparation
@@ -14,9 +14,10 @@ We choose the [username password sample](https://github.com/AzureAD/microsoft-au
 because it would require no user interaction,
 so that our time measurement would not be affected by slow human interaction.
 
-2. Configure a config.json for your sample as you normally would.
+2. Configure a config.json for your sample per
+   [instruction](https://github.com/AzureAD/microsoft-authentication-library-for-python/blob/1.0.0/sample/username_password_sample.py#L2-L15).
 
-3. In order to time it, you would want to add this snippet at the very beginning of your sample:
+3. In order to time it, you would want to add this optional snippet at the very beginning of your sample:
 
    ```python
    import time; t = time.time()
@@ -35,17 +36,24 @@ so that our time measurement would not be affected by slow human interaction.
    [these two lines](https://github.com/AzureAD/microsoft-authentication-library-for-python/blob/1.0.0/sample/username_password_sample.py#L31-L32)
    to enable logging for you to see what happens under the hood.
 
-4. Now run it several times. You will like see an output like this:
+
+Before
+------
+
+Now run it several times. You will like see an output like this:
 
    ```
+   $ python username_password_sample.py config.json
    It took 0.9160797595977783 second(s)
 
+   $ python username_password_sample.py config.json
    It took 0.7800290584564209 second(s)
 
+   $ python username_password_sample.py config.json
    It took 0.8385567665100098 second(s)
    ```
 
-   So it took roughly 0.8x seconds to acquire a token.
+   So it took roughly 0.8+ seconds to acquire a token.
 
 
 Actual Magic
@@ -59,35 +67,47 @@ and then add this line at the very beginning of your sample:
 import requests_cache; requests_cache.install_cache()
 ```
 
+
+After
+-----
+
 Now run it several times. You will like see an output like this:
 
    ```
+   $ python username_password_sample.py config.json
    It took 0.41900205612182617 second(s)
 
+   $ python username_password_sample.py config.json
    It took 0.480008602142334 second(s)
 
+   $ python username_password_sample.py config.json
    It took 0.44204020500183105 second(s)
    ```
 
-So it took roughly 0.4x seconds to acquire a token.
+So it took roughly 0.4+ seconds to acquire a token.
 
 
 What is going on?
 -----------------
 
-Before acquiring a token, MSAL would need to hit several discovery endpoint to find some metadata.
+Before acquiring a token, MSAL would need to hit several discovery endpoints to find some metadata.
 These metadata are infrequently changed, so they can be cached and reused.
-All these are standard practice happening on the HTTP layer,
+All these are standard practice happening in the HTTP layer,
 that's why MSAL Python does not have to implement such behavior by itself,
 and a generic HTTP cache library would do this job for us.
 
-In fact, this trick works not just for MSAL Python, it works for the other parts of your app.
+In our case, MSAL Python already uses a popular HTTP library named `requests`,
+and then there is another generic library `requests-cache`
+designed to monkey-patch the `requests` and provide HTTP cache behaviors, automatically.
+
+In fact, this trick does not just help MSAL Python,
+it improves all other cache-able HTTP traffic of your app.
 
 
 Conclusion
 ----------
 
-Now you have it, a whopping 50% to 100% performance gain with only one single line of code.
+Now you have it, a whopping 1.5x to 2x performance gain by only one single line of code.
 And it is universally applicable to all your apps utilizing HTTP.
 
 Happy Hacking!
