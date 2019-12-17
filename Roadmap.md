@@ -3,6 +3,7 @@
 Date | Release | Main features
 -----| ------- | ---------|
 Coming soon| 1.1.0 |[Milestone 1.1.0](https://github.com/AzureAD/microsoft-authentication-library-for-python/milestone/7)
+12/2019 | 1.0.0 | [GA of MSAL Python](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
 11/2019| 1.0.0 | [Public Preview of MSAL Python](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/msal-python-1-release)
 10/2019 | 0.9.0 | Improvements to API of previous released features. Release candidate for 1.0.0.
 10/2019 | 0.8.0 | Support for B2C authentication, Helper method to get id token in auth code flow
