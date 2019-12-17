@@ -25,6 +25,7 @@
 ### News
 * [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-python/releases)
 * [MSAL Python 1.0.0 Public Preview](msal-python-1-release)
+* [MSAL Python is generally available](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
 * [[Roadmap]]
 
 ### Relevant Resources
