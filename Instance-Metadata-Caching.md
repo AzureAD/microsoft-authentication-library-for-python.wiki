@@ -99,6 +99,9 @@ and a generic HTTP cache library would do this job for us.
 In our case, MSAL Python already uses a popular HTTP library named `requests`,
 and then there is another generic library `requests-cache`
 designed to monkey-patch the `requests` and provide HTTP cache behaviors, automatically.
+Even better, its default behavior is to persist it on disk,
+so our command-line sample still benefits from such HTTP cache,
+dispite running as a new process every time.
 
 In fact, this trick does not just help MSAL Python,
 it improves all other cache-able HTTP traffic of your app.
