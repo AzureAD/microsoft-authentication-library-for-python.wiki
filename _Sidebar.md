@@ -21,7 +21,7 @@
 * [National Clouds](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-national-cloud?tabs=python)
 * [[Username Password Authentication]]
 * [How to generate secret and/or certificate for Confidential Client](https://github.com/AzureAD/microsoft-authentication-library-for-python/wiki/Client-Credentials)
-
+* [Handle SameSite cookie changes on Chrome](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-handle-samesite-cookie-changes-chrome-browser?tabs=python)
 ### News
 * [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-python/releases)
 * [MSAL Python 1.0.0 Public Preview](msal-python-1-release)
