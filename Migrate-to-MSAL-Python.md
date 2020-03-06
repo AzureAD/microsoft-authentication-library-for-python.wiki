@@ -53,6 +53,15 @@ If you are already familiar with the Azure AD for developers (v1.0) endpoint (an
 
 ADAL Python acquires tokens for resources, but MSAL Python acquires tokens for scopes. The API surface in MSAL Python does not have resource paramater anymore. You would need to provide scopes as a list of strings that declare the desired permissions and resources that are requested. Well known scopes are the [Microsoft Graph's scopes](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
+You can use the `/.default` scope suffix to help migrate your apps from the v1.0 endpoint (ADAL) to the Microsoft identity platform endpoint (MSAL). For example, a scope value of `https://graph.microsoft.com/.default` is functionally the same as the v1.0 endpoints `resource=https://graph.microsoft.com`. Even if your resource was not in the URL form, but a resource ID on the form `resource_id = "XXXXXXXX-XXXX-XXXX-XXXXXXXXXXXX"`, you can still use `scope = [ resource_id + "/.default" ]`.
+
+Reference: 
+
+* [The /.default scope](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#the-default-scope)
+
+* [Scopes for a Web API accepting v1.0 tokens.](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-v1-app-scopes)
+
+
 ## API mapping
 
 | API in ADAL Python  | Roughly maps to API in MSAL Python |
