@@ -23,6 +23,14 @@ for instance read the following article which explains
      - or you have provided a way for users to consent to the application (See [Requesting individual user consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#requesting-individual-user-consent))
      - or you have provided a way for the tenant admin to consent for the application (See [admin consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#requesting-consent-for-an-entire-tenant))
 
+## Setup
+
+Microsoft identity platform supports username password flow on public client application only.
+So you would need to configure your app in this way. The follow screenshot is the panel from Azure Portal.
+
+![Public App Setup](https://user-images.githubusercontent.com/821550/76988648-4499c280-6902-11ea-8be5-00292624a274.png)
+
+
 ## Known issues
 
 There is currently a bug on the service side affecting users whose passwords has URL unfriendly characters.
