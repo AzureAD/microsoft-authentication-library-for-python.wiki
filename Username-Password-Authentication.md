@@ -23,6 +23,11 @@ for instance read the following article which explains
      - or you have provided a way for users to consent to the application (See [Requesting individual user consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#requesting-individual-user-consent))
      - or you have provided a way for the tenant admin to consent for the application (See [admin consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#requesting-consent-for-an-entire-tenant))
 
+
+## Recommendations
+
+Even if you choose to use Username Password Authentication, you should not persist end user's password. After the initial username password authentication succeeded, MSAL's token cache would kick in, and cache the refresh token (RT) automatically. From now on, your app can just call MSAL's [`acquire_token_silent()`](https://msal-python.readthedocs.io/en/latest/#msal.ClientApplication.acquire_token_silent) to obtain new access token without username and password.
+
 ## Setup
 
 Microsoft identity platform supports username password flow on public client application only.
