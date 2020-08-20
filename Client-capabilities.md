@@ -25,6 +25,7 @@ decoded_claims = str(base64.b64decode(claims), "utf-8")
 # Auth endpoint call for interactive login (you can use auth url helper - BuildAuthUri(..., claims=decoded_claims)
 result = app.acquire_token_by_authorization_code(..., claims=decoded_claims)
 ```
+- This new access token can now be used in the request to resource.
 
 
 
