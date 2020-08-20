@@ -18,12 +18,13 @@ claims="returned_claims"
 It consists of HTTP Status code which must be 401 and 
 www-authenticate header which contains the fields mentioned above. More details in about it in [this](https://microsoft.sharepoint.com/:w:/t/aad/protocols/ERSWYtOQB45GgG4e2q3Cz00B6C36zi4gAs6JhdQG_wvVeQ?rtime=yEUj_nvd1kg&wdLOR=cB0CF5D1C-739A-4A91-983A-DBBDB9E775A6) doc. 
 Clients need to extract the claims and then pass it to acquire_token_by_* method.
-- **IMPORTANT** - The claims returned from the resource is base64-encoded payload. MSAL acquire_token methods accept claims parameter as a json string. Clients must Base-64 decode the payload in the claims challenge header and then pass it to acquire_token like this:
+- The claims returned from the resource can be base64-encoded payload. MSAL acquire_token methods accept claims parameter as a json string. Clients must Base-64 decode the payload from the claims challenge header, if needed and then pass it to acquire_token like this:
 ```Python
 claims = "claims returned from resource"
-decoded_claims = str(base64.b64decode(claims), "utf-8")
-# Auth endpoint call for interactive login (you can use auth url helper - BuildAuthUri(..., claims=decoded_claims)
-result = app.acquire_token_by_authorization_code(..., claims=decoded_claims)
+# if claims are encoded, decode them
+# decoded_claims = str(base64.b64decode(claims), "utf-8")
+# Auth endpoint call for interactive login (you can use auth url helper - BuildAuthUri(..., claims=claims)
+result = app.acquire_token_by_authorization_code(..., claims=claims)
 ```
 - This new access token can now be used in the request to resource.
 
