@@ -23,8 +23,8 @@ Clients need to extract the claims and then pass it to acquire_token_by_* method
 claims = "claims returned from resource"
 # if claims are encoded, decode them
 # decoded_claims = str(base64.b64decode(claims), "utf-8")
-# Auth endpoint call for interactive login (you can use auth url helper - BuildAuthUri(..., claims=claims)
-result = app.acquire_token_by_authorization_code(..., claims=claims)
+# Auth endpoint call for interactive login (you can use auth url helper - BuildAuthUri(..., claims_challenge=claims)
+result = app.acquire_token_by_authorization_code(..., claims_challenge=claims)
 ```
 - This new access token can now be used in the request to resource.
 
