@@ -28,7 +28,7 @@ result = None
 
 # Try acquire_token_silent call with this claims 
 accounts = app.get_accounts()
-if accounts:  # So all account(s) belong to the current signed-in user
+if accounts:  # Assuming you already have one-cache-per-user setup, now all account(s) belong to the current signed-in user
     result = cca.acquire_token_silent(scope, account=accounts[0], claims_challenge=claims)
 if not result:
     # Auth endpoint call for interactive login (you can use auth url helper)
