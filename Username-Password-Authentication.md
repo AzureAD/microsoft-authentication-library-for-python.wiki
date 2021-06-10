@@ -36,7 +36,3 @@ So you would need to configure your app in this way. The follow screenshot is th
 ![Public App Setup](https://user-images.githubusercontent.com/821550/76988648-4499c280-6902-11ea-8be5-00292624a274.png)
 
 
-## Known issues
-
-There is currently a bug on the service side affecting users whose passwords has URL unfriendly characters.
-For details see [Error in token acquisition when password contains special characters #1492](https://github.com/AzureAD/azure-activedirectory-library-for-dotnet/issues/1492).
