@@ -20,6 +20,7 @@ Follow the topics below for detailed explanation with MSAL Python code usage for
 
 - Acquire token **as the application itself** using [client credentials](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=python#acquiretokenforclient-api), and not for a user. For example, in apps which process users in batches and not a particular user such as in syncing tools.
 - In the case of Web Apps or Web APIs **calling another downstream Web API in the name of the user**, use the [On Behalf Of flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-on-behalf-of-flow) to acquire a token based on some User assertion (SAML for instance, or a JWT token).
+  MSAL Python does not yet have a standalone OBO sample. For now, you can refer to this [internal test case](https://github.com/AzureAD/microsoft-authentication-library-for-python/blob/1.24.0/tests/test_e2e.py#L602-L644) to see how OBO works.
 - **For Web apps in the name of a user**, acquire tokens by [authorization code](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-call-api-acquire-token?tabs=python) after letting the user sign-in through the authorization request URL. This is typically the mechanism used by an application which lets the user sign-in using Open ID Connect, but then wants to access Web APIs for this particular user.
 
 ### MSAL Python caches tokens
