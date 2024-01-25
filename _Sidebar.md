@@ -1,5 +1,4 @@
 ### Getting started with MSAL Python
-# MSAL Python
 
 Please see the [MSAL Python official documentation](https://learn.microsoft.com/en-us/entra/msal/python/)
 
