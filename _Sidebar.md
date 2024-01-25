@@ -1,6 +1,6 @@
 ### Getting started with MSAL Python
 
-* Please see the [MSAL Python official documentation](https://learn.microsoft.com/en-us/entra/msal/python/)
+* Please see the official documentation for [MSAL Python](https://learn.microsoft.com/en-us/entra/msal/python/)
 
 ### News
 * [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-python/releases)
